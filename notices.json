@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:24+00:00",
+  "updatedAt": "2026-11-30T04:42+00:00",
   "count": 28,
   "notices": [
     {
@@ -67,6 +67,23 @@
       "specials": []
     },
     {
+      "id": "plfil-4608",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "광고",
+      "title": "브랜드 광고 체격 좋으신 20~40대 남자 셀럽 라이팅&대역모델 구인합니",
+      "role": "",
+      "gender": "any",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "성별 무관 · 나이 무관",
+      "due": "2026-12-01",
+      "url": "https://plfil.com/casting/4608",
+      "email": null,
+      "specials": [],
+      "pay": "35만원 ~ 35만원"
+    },
+    {
       "id": "plfil-4607",
       "source": "플필",
       "sourceType": "platform",
@@ -116,23 +133,6 @@
       "email": null,
       "specials": [],
       "pay": "10만원 ~ 10만원"
-    },
-    {
-      "id": "plfil-4604",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "광고",
-      "title": "브랜드 광고 셀럽 라이팅&대역 가능한 20~30대 남자 모델 구인합니다",
-      "role": "",
-      "gender": "any",
-      "ageMin": null,
-      "ageMax": null,
-      "ageText": "성별 무관 · 나이 무관",
-      "due": "2026-11-30",
-      "url": "https://plfil.com/casting/4604",
-      "email": null,
-      "specials": [],
-      "pay": "35만원 ~ 35만원"
     },
     {
       "id": "plfil-4602",
