@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T16:19+00:00",
+  "updatedAt": "2026-12-01T07:22+00:00",
   "count": 28,
   "notices": [
     {
@@ -65,6 +65,40 @@
       "url": "https://www.myonepick.com/audi/list/",
       "email": null,
       "specials": []
+    },
+    {
+      "id": "plfil-4616",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "",
+      "title": "장편 상업 영화 <은폐>에서 배우를 모집합니다.",
+      "role": "",
+      "gender": "any",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "성별 무관 · 나이 무관",
+      "due": "2026-12-18",
+      "url": "https://plfil.com/casting/4616",
+      "email": null,
+      "specials": [],
+      "pay": ""
+    },
+    {
+      "id": "plfil-4615",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "TV/OTT",
+      "title": "탐정들의영업비밀(재연)",
+      "role": "",
+      "gender": "any",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "성별 무관 · 나이 무관 외 1개 배역",
+      "due": "2026-12-31",
+      "url": "https://plfil.com/casting/4615",
+      "email": null,
+      "specials": [],
+      "pay": ""
     },
     {
       "id": "plfil-4614",
@@ -235,40 +269,6 @@
       "email": null,
       "specials": [],
       "pay": "25만원 ~ 25만원"
-    },
-    {
-      "id": "plfil-4597",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "기타",
-      "title": "📷[인형탈 리얼카메라] 일반인 리액션 배우 모집합니다!",
-      "role": "",
-      "gender": "any",
-      "ageMin": 20,
-      "ageMax": 31,
-      "ageText": "성별 무관 · 20세 ~ 31세",
-      "due": "2026-12-01",
-      "url": "https://plfil.com/casting/4597",
-      "email": null,
-      "specials": [],
-      "pay": ""
-    },
-    {
-      "id": "plfil-4591",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "",
-      "title": "대학 과제 뮤직비디오 주연배우 모집",
-      "role": "",
-      "gender": "male",
-      "ageMin": 20,
-      "ageMax": 35,
-      "ageText": "남성 · 20세 ~ 35세 외 1개 배역",
-      "due": "2026-12-02",
-      "url": "https://plfil.com/casting/4591",
-      "email": null,
-      "specials": [],
-      "pay": "10만원 ~ 10만원"
     },
     {
       "id": "castingmap-cd-40",
