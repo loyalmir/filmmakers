@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:01+00:00",
+  "updatedAt": "2026-12-06T19:33+00:00",
   "count": 29,
   "notices": [
     {
@@ -134,23 +134,6 @@
       "pay": "20만원 ~ 100만원"
     },
     {
-      "id": "plfil-4621",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "TV/OTT",
-      "title": "글로벌OTT 프로그램에서 인물 섭외 합니다.",
-      "role": "",
-      "gender": "female",
-      "ageMin": 35,
-      "ageMax": 35,
-      "ageText": "여성 · 35세 ~ 100세",
-      "due": "2026-12-06",
-      "url": "https://plfil.com/casting/4621",
-      "email": null,
-      "specials": [],
-      "pay": "25만원 ~ 25만원"
-    },
-    {
       "id": "plfil-4620",
       "source": "플필",
       "sourceType": "platform",
@@ -200,23 +183,6 @@
       "email": null,
       "specials": [],
       "pay": ""
-    },
-    {
-      "id": "plfil-4602",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "기타",
-      "title": "자사 신상 샴푸 SNS 광고 40~50대 여성 모델 모집",
-      "role": "",
-      "gender": "female",
-      "ageMin": 40,
-      "ageMax": 59,
-      "ageText": "여성 · 40세 ~ 59세",
-      "due": "2026-12-06",
-      "url": "https://plfil.com/casting/4602",
-      "email": null,
-      "specials": [],
-      "pay": "25만원 ~ 25만원"
     },
     {
       "id": "plfil-4578",
@@ -285,6 +251,40 @@
       "email": null,
       "specials": [],
       "pay": "30만원 ~ 30만원"
+    },
+    {
+      "id": "plfil-3780",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "TV/OTT",
+      "title": "일본어 가능자 모집합니다.",
+      "role": "",
+      "gender": "any",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "성별 무관 · 나이 무관",
+      "due": "2026-12-31",
+      "url": "https://plfil.com/casting/3780",
+      "email": null,
+      "specials": [],
+      "pay": "10만원 ~ 100만원"
+    },
+    {
+      "id": "plfil-3581",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "TV/OTT",
+      "title": "이미지 단역 모집합니다.",
+      "role": "",
+      "gender": "any",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "성별 무관 · 나이 무관",
+      "due": "2026-12-31",
+      "url": "https://plfil.com/casting/3581",
+      "email": null,
+      "specials": [],
+      "pay": "15만원 ~ 20만원"
     },
     {
       "id": "castingmap-cd-40",
