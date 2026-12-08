@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:37+00:00",
+  "updatedAt": "2026-12-08T00:06+00:00",
   "count": 29,
   "notices": [
     {
@@ -132,23 +132,6 @@
       "email": null,
       "specials": [],
       "pay": "15만원 ~ 15만원"
-    },
-    {
-      "id": "plfil-4631",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "광고",
-      "title": "통신사 광고 20~30대 남녀, 50~60대 여자모델 구인합니다",
-      "role": "",
-      "gender": "any",
-      "ageMin": null,
-      "ageMax": null,
-      "ageText": "성별 무관 · 나이 무관",
-      "due": "2026-12-07",
-      "url": "https://plfil.com/casting/4631",
-      "email": null,
-      "specials": [],
-      "pay": ""
     },
     {
       "id": "plfil-4630",
@@ -285,6 +268,23 @@
       "email": null,
       "specials": [],
       "pay": "20만원 ~ 100만원"
+    },
+    {
+      "id": "plfil-3829",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "",
+      "title": "오디션 <제스처맨> 여자 주인공 캐스팅 공고",
+      "role": "",
+      "gender": "female",
+      "ageMin": 20,
+      "ageMax": 28,
+      "ageText": "여성 · 20세 ~ 28세",
+      "due": "2027-02-24",
+      "url": "https://plfil.com/casting/3829",
+      "email": null,
+      "specials": [],
+      "pay": "30만원 ~ 30만원"
     },
     {
       "id": "castingmap-cd-40",
