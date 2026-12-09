@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T07:14+00:00",
+ "updatedAt": "2026-12-09T22:49+00:00",
  "directors": [
   {
    "id": 1,
@@ -1897,27 +1897,27 @@
  ],
  "board": [
   {
-   "id": 38,
-   "title": "드라마 운명을 보는 회사원",
-   "address": "강남구 논현로175길 60 2층",
-   "url": "https://castingmap.co.kr/casting-board/38",
-   "checked": "2026-11-04",
-   "firstSeen": "2026-11-04"
-  },
-  {
    "id": 45,
    "title": "영화 남은정",
-   "address": "강남구 도산대로 59길 26 — 영화 동티 강남구 도산대로8길 17-11 1층 — 영화 투피스 강남구 도산대로96길 13",
+   "address": "강남구 논현로175길 60 2층 — 드라마 정조 강남구 도산대로 59길 26 — 영화 동티 강남구 도산대로96길 13",
    "url": "https://castingmap.co.kr/casting-board/45",
-   "checked": "2026-11-04",
+   "checked": "2026-12-09",
    "firstSeen": "baseline"
+  },
+  {
+   "id": 47,
+   "title": "영화 아버지의 비밀",
+   "address": "강남구 봉은사로63길 7 3층",
+   "url": "https://castingmap.co.kr/casting-board/47",
+   "checked": "2026-12-09",
+   "firstSeen": "2026-12-09"
   },
   {
    "id": 30,
    "title": "드라마 조련의 여왕",
    "address": "강남구 학동로30길 16 7층 — 드라마 오늘도 출근 경기 고양시 덕양구 청초로 66 1711호",
    "url": "https://castingmap.co.kr/casting-board/30",
-   "checked": "2026-11-04",
+   "checked": "2026-12-09",
    "firstSeen": "baseline"
   },
   {
@@ -1925,15 +1925,15 @@
    "title": "드라마 50일의 썸",
    "address": "마포구 상암동 1650 로비",
    "url": "https://castingmap.co.kr/casting-board/40",
-   "checked": "2026-11-04",
+   "checked": "2026-12-09",
    "firstSeen": "2026-11-04"
   },
   {
    "id": 36,
    "title": "환생경찰",
-   "address": "마포구 성암로 15길 20 — 속풀이쇼 동치미 마포구 성암로 330 DMC첨단산업센터 5층 — 영화 건강하기만 하면 돼! , 영화 탁란 , 영화 와우 마포구 월드컵북로 434 12층 — 영화 금월도 서초구 나루터로 12길 19 2층 — 비공개 작품 (나루터로 2층) 영등포구 의사당대로1길 25 9층",
+   "address": "마포구 성암로 15길 20 — 속풀이쇼 동치미 마포구 월드컵북로54길 11 7층 — 드라마 서라벌라이프 서초구 나루터로 12길 19 2층 — 비공개 작품 (나루터로 2층) 영등포구 의사당대로1길 25 9층",
    "url": "https://castingmap.co.kr/casting-board/36",
-   "checked": "2026-11-04",
+   "checked": "2026-12-09",
    "firstSeen": "baseline"
   },
   {
@@ -1941,7 +1941,7 @@
    "title": "영화 안개무덤",
    "address": "용산구 독서당로 46 2층 209호",
    "url": "https://castingmap.co.kr/casting-board/39",
-   "checked": "2026-11-04",
+   "checked": "2026-12-09",
    "firstSeen": "baseline"
   }
  ]
