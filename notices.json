@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T10:47+00:00",
+  "updatedAt": "2026-12-13T02:25+00:00",
   "count": 28,
   "notices": [
     {
@@ -84,23 +84,6 @@
       "pay": "35만원 ~ 35만원"
     },
     {
-      "id": "plfil-4648",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "TV/OTT",
-      "title": "KBS2 일일드라마 <욕망의 덫>",
-      "role": "",
-      "gender": "male",
-      "ageMin": 35,
-      "ageMax": 38,
-      "ageText": "남성 · 35세 ~ 38세",
-      "due": "2026-12-12",
-      "url": "https://plfil.com/casting/4648",
-      "email": null,
-      "specials": [],
-      "pay": ""
-    },
-    {
       "id": "plfil-4647",
       "source": "플필",
       "sourceType": "platform",
@@ -133,23 +116,6 @@
       "email": null,
       "specials": [],
       "pay": "10만원 ~ 10만원"
-    },
-    {
-      "id": "plfil-4645",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "기타",
-      "title": "* 12월 27일~28일 사이, 1회차 촬영 야구코치 역 구합니다. *",
-      "role": "",
-      "gender": "male",
-      "ageMin": 35,
-      "ageMax": 50,
-      "ageText": "남성 · 35세 ~ 50세",
-      "due": "2026-12-12",
-      "url": "https://plfil.com/casting/4645",
-      "email": null,
-      "specials": [],
-      "pay": "30만원 ~ 30만원"
     },
     {
       "id": "plfil-4644",
@@ -269,6 +235,40 @@
       "email": null,
       "specials": [],
       "pay": "20만원 ~ 100만원"
+    },
+    {
+      "id": "plfil-4620",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "",
+      "title": "상업영화 <은폐> 조단역 배우 모집합니다",
+      "role": "",
+      "gender": "male",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "남성 · 나이 무관 외 1개 배역",
+      "due": "2026-12-18",
+      "url": "https://plfil.com/casting/4620",
+      "email": null,
+      "specials": [],
+      "pay": "10만원 ~ 100만원"
+    },
+    {
+      "id": "plfil-4615",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "TV/OTT",
+      "title": "탐정들의영업비밀(재연)",
+      "role": "",
+      "gender": "any",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "성별 무관 · 나이 무관 외 1개 배역",
+      "due": "2026-12-31",
+      "url": "https://plfil.com/casting/4615",
+      "email": null,
+      "specials": [],
+      "pay": ""
     },
     {
       "id": "castingmap-cd-40",
