@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T02:25+00:00",
+  "updatedAt": "2026-12-13T16:45+00:00",
   "count": 28,
   "notices": [
     {
@@ -67,18 +67,18 @@
       "specials": []
     },
     {
-      "id": "plfil-4649",
+      "id": "plfil-4650",
       "source": "플필",
       "sourceType": "platform",
       "cat": "광고",
-      "title": "전자 광고 40~60대 남녀모델 구인합니다",
+      "title": "전자 광고 30대 여자모델 구인합니다",
       "role": "",
       "gender": "any",
       "ageMin": null,
       "ageMax": null,
       "ageText": "성별 무관 · 나이 무관",
-      "due": "2026-12-13",
-      "url": "https://plfil.com/casting/4649",
+      "due": "2026-12-14",
+      "url": "https://plfil.com/casting/4650",
       "email": null,
       "specials": [],
       "pay": "35만원 ~ 35만원"
@@ -99,23 +99,6 @@
       "email": null,
       "specials": [],
       "pay": "40만원 ~ 40만원"
-    },
-    {
-      "id": "plfil-4646",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "",
-      "title": "칵테일사랑 뮤비 남1여1 배우 모집",
-      "role": "",
-      "gender": "male",
-      "ageMin": 20,
-      "ageMax": 30,
-      "ageText": "남성 · 20세 ~ 30세 외 1개 배역",
-      "due": "2026-12-13",
-      "url": "https://plfil.com/casting/4646",
-      "email": null,
-      "specials": [],
-      "pay": "10만원 ~ 10만원"
     },
     {
       "id": "plfil-4644",
@@ -164,23 +147,6 @@
       "ageText": "여성 · 50세 ~ 64세",
       "due": "2026-12-14",
       "url": "https://plfil.com/casting/4641",
-      "email": null,
-      "specials": [],
-      "pay": "10만원 ~ 10만원"
-    },
-    {
-      "id": "plfil-4639",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "",
-      "title": "뮤비 배우 모집",
-      "role": "",
-      "gender": "male",
-      "ageMin": null,
-      "ageMax": null,
-      "ageText": "남성 · 나이 무관 외 1개 배역",
-      "due": "2026-12-13",
-      "url": "https://plfil.com/casting/4639",
       "email": null,
       "specials": [],
       "pay": "10만원 ~ 10만원"
@@ -269,6 +235,40 @@
       "email": null,
       "specials": [],
       "pay": ""
+    },
+    {
+      "id": "plfil-4578",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "기타",
+      "title": "군대컨셉 릴스 숏츠 촬영 배우",
+      "role": "",
+      "gender": "female",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "여성 · 나이 무관",
+      "due": "2028-01-31",
+      "url": "https://plfil.com/casting/4578",
+      "email": null,
+      "specials": [],
+      "pay": "10만원 ~ 10만원"
+    },
+    {
+      "id": "plfil-4281",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "TV/OTT",
+      "title": "tvn 드라마 단역 모집합니다",
+      "role": "",
+      "gender": "any",
+      "ageMin": 20,
+      "ageMax": 69,
+      "ageText": "성별 무관 · 20세 ~ 69세 외 2개 배역",
+      "due": "2026-12-31",
+      "url": "https://plfil.com/casting/4281",
+      "email": null,
+      "specials": [],
+      "pay": "30만원 ~ 50만원"
     },
     {
       "id": "castingmap-cd-40",
