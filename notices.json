@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:41+00:00",
+  "updatedAt": "2026-12-17T19:26+00:00",
   "count": 30,
   "notices": [
     {
@@ -97,6 +97,23 @@
       "url": "https://www.myonepick.com/audi/list/",
       "email": null,
       "specials": []
+    },
+    {
+      "id": "plfil-4671",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "",
+      "title": "영상 동아리 시그널의 <대학생 스케치코미디>에 출연하실 남자 배우 한 분",
+      "role": "",
+      "gender": "male",
+      "ageMin": 20,
+      "ageMax": 26,
+      "ageText": "남성 · 20세 ~ 26세",
+      "due": "2026-12-20",
+      "url": "https://plfil.com/casting/4671",
+      "email": null,
+      "specials": [],
+      "pay": "10만원 ~ 10만원"
     },
     {
       "id": "plfil-4670",
@@ -201,23 +218,6 @@
       "pay": "10만원 ~ 20만원"
     },
     {
-      "id": "plfil-4664",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "기타",
-      "title": "패션쇼 임산부 모델 섭외합니다. (전문 모델 경험 없어도 괜찮습니다.)",
-      "role": "",
-      "gender": "any",
-      "ageMin": null,
-      "ageMax": null,
-      "ageText": "성별 무관 · 나이 무관",
-      "due": "2026-12-17",
-      "url": "https://plfil.com/casting/4664",
-      "email": null,
-      "specials": [],
-      "pay": "20만원 ~ 20만원"
-    },
-    {
       "id": "plfil-4663",
       "source": "플필",
       "sourceType": "platform",
@@ -233,40 +233,6 @@
       "email": null,
       "specials": [],
       "pay": "250만원 ~ 250만원"
-    },
-    {
-      "id": "plfil-4662",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "광고",
-      "title": "L전자 광고 30대 초중반 남자모델 구인합니다",
-      "role": "",
-      "gender": "any",
-      "ageMin": null,
-      "ageMax": null,
-      "ageText": "성별 무관 · 나이 무관",
-      "due": "2026-12-17",
-      "url": "https://plfil.com/casting/4662",
-      "email": null,
-      "specials": [],
-      "pay": "35만원 ~ 35만원"
-    },
-    {
-      "id": "plfil-4661",
-      "source": "플필",
-      "sourceType": "platform",
-      "cat": "광고",
-      "title": "의류브랜드 광고 셀럽 라이팅&대역 가능한 20~30대 여자 모델 구인합니",
-      "role": "",
-      "gender": "any",
-      "ageMin": null,
-      "ageMax": null,
-      "ageText": "성별 무관 · 나이 무관",
-      "due": "2026-12-17",
-      "url": "https://plfil.com/casting/4661",
-      "email": null,
-      "specials": [],
-      "pay": "35만원 ~ 35만원"
     },
     {
       "id": "plfil-4657",
@@ -301,6 +267,40 @@
       "email": null,
       "specials": [],
       "pay": ""
+    },
+    {
+      "id": "plfil-4630",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "",
+      "title": "군대 여신 간부 역할 모집",
+      "role": "",
+      "gender": "female",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "여성 · 나이 무관",
+      "due": "2026-12-31",
+      "url": "https://plfil.com/casting/4630",
+      "email": null,
+      "specials": [],
+      "pay": "10만원 ~ 15만원"
+    },
+    {
+      "id": "plfil-4627",
+      "source": "플필",
+      "sourceType": "platform",
+      "cat": "TV/OTT",
+      "title": "tvN 사극 드라마",
+      "role": "",
+      "gender": "any",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "성별 무관 · 나이 무관 외 2개 배역",
+      "due": "2027-02-28",
+      "url": "https://plfil.com/casting/4627",
+      "email": null,
+      "specials": [],
+      "pay": "20만원 ~ 100만원"
     },
     {
       "id": "castingmap-cd-40",
