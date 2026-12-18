@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-17T23:12+00:00",
-  "count": 30,
+  "updatedAt": "2026-12-18T02:53+00:00",
+  "count": 31,
   "notices": [
+    {
+      "id": "onepick-998",
+      "source": "원픽",
+      "sourceType": "platform",
+      "cat": "뮤지컬",
+      "title": "[오디션] 2027 창작뮤지컬 〈청산〉 배역·아역·앙상블 공개 오디션 공고",
+      "role": "나이 무관 | 성별 무관 | 경력 무관",
+      "gender": "any",
+      "ageMin": null,
+      "ageMax": null,
+      "ageText": "나이 무관 | 성별 무관 | 경력 무관",
+      "due": "2027-01-13",
+      "url": "https://www.myonepick.com/audi/list/",
+      "email": null,
+      "specials": []
+    },
     {
       "id": "onepick-997",
       "source": "원픽",
@@ -190,10 +206,10 @@
       "cat": "기타",
       "title": "[NASTY JAPAN] 유튜브 리뷰 콘텐츠 촬영 일본인 호스트 출연자",
       "role": "",
-      "gender": "female",
+      "gender": "any",
       "ageMin": 20,
       "ageMax": 36,
-      "ageText": "여성 · 20세 ~ 36세",
+      "ageText": "성별 무관 · 20세 ~ 36세",
       "due": "2027-01-15",
       "url": "https://plfil.com/casting/4666",
       "email": null,
