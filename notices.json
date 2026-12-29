@@ -1,7 +1,23 @@
 {
-  "updatedAt": "2026-12-29T02:38+00:00",
-  "count": 19,
+  "updatedAt": "2026-12-29T10:08+00:00",
+  "count": 20,
   "notices": [
+    {
+      "id": "onepick-999",
+      "source": "원픽",
+      "sourceType": "platform",
+      "cat": "드라마, TV 드라마",
+      "title": "OTT 10부작드라마 <OOO차> 20대 초반 여자 배우 캐스팅",
+      "role": "나이 20대 | 성별 여성 | 경력 무관",
+      "gender": "female",
+      "ageMin": 20,
+      "ageMax": 29,
+      "ageText": "나이 20대 | 성별 여성 | 경력 무관",
+      "due": "2027-01-06",
+      "url": "https://www.myonepick.com/audi/list/",
+      "email": null,
+      "specials": []
+    },
     {
       "id": "onepick-998",
       "source": "원픽",
